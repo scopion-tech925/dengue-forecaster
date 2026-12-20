@@ -18,7 +18,7 @@
 
 **Programming for AI (2025-AI-252) · Project 3: PyTorch + MLflow**
 
-[🌐 Live Web App](#) &nbsp;•&nbsp; [📊 Results](#-results) &nbsp;•&nbsp; [🚀 Quick Start](#-quick-start) &nbsp;•&nbsp; [🧪 Reproduce](#-reproduce-everything)
+[🌐 Live Web App](https://dengue-forecaster-bangladesh.streamlit.app/) &nbsp;•&nbsp; [📊 Results](#-results) &nbsp;•&nbsp; [🚀 Quick Start](#-quick-start) &nbsp;•&nbsp; [🧪 Reproduce](#-reproduce-everything)
 
 </div>
 
