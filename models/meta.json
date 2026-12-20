@@ -1,0 +1,64 @@
+{
+  "features": [
+    "temp_c",
+    "temp_max_c",
+    "rain_mm",
+    "humidity"
+  ],
+  "districts": [
+    "Bangladesh"
+  ],
+  "channels": [
+    "cases_log1p",
+    "temp_c",
+    "temp_max_c",
+    "rain_mm",
+    "humidity",
+    "doy_sin",
+    "doy_cos",
+    "district=Bangladesh"
+  ],
+  "mean": [
+    2.8388400077819824,
+    24.963756561279297,
+    30.084407806396484,
+    5.904374122619629,
+    75.53305053710938,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "std": [
+    3.114032506942749,
+    4.644818305969238,
+    4.179788112640381,
+    10.929088592529297,
+    13.315986633300781,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "window": 21,
+  "horizon": 7,
+  "train_end": "2024-04-09",
+  "val_end": "2025-01-22",
+  "n_samples": {
+    "train": 778,
+    "val": 95,
+    "test": 37
+  },
+  "params": {
+    "cell": "gru",
+    "hidden": 32,
+    "layers": 1,
+    "dropout": 0.02904180608409973,
+    "lr": 0.005399484409787433,
+    "batch_size": 128
+  },
+  "test_metrics": {
+    "mae": 41.08460998535156,
+    "rmse": 52.75315856933594,
+    "baseline_mae": 29.10145378112793,
+    "baseline_rmse": 39.252952575683594
+  }
+}

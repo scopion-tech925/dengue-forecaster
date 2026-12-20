@@ -1,0 +1,5 @@
+{
+  "run_id": "d6de9d7281594d90951e8c6edf0b0310",
+  "model_uri": "runs:/d6de9d7281594d90951e8c6edf0b0310/model",
+  "experiment": "dengue-forecaster"
+}

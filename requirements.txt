@@ -1,0 +1,9 @@
+torch
+pandas
+numpy
+matplotlib
+optuna
+mlflow
+streamlit
+openpyxl
+pdfplumber
