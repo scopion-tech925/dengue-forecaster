@@ -159,7 +159,7 @@ The change to predict the difference from the last day did lower the validation 
 Run the app only (trained weights and cleaned data are included in the repository):
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/scopion-tech925/dengue-forecaster.git
 cd dengue-forecaster
 python -m venv venv
 venv\Scripts\activate          # macOS/Linux: source venv/bin/activate
